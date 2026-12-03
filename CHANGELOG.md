@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This file was started on May 30, 2025. Changes prior to this date are not included in the CHANGELOG.
 
+## [v0.20261202.1] - 2026-12-02
+
+### Fixed
+- Pin community.general collection to 13.5.0 to restore compatibility with ansible-core 2.16, fixing failures loading the to_yaml filter and other plugins (osism/container-image-ceph-ansible#730)
+
+### Dependencies
+- community.general 13.5.0 → 13.5.1 (osism/container-image-ceph-ansible#731)
+- cryptography 48.0.1 → 50.0.2 (osism/container-image-ceph-ansible#710, osism/container-image-ceph-ansible#733)
+
 ## [v0.20261111.0] - 2026-11-11
 
 ### Fixed
